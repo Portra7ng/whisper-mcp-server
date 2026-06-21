@@ -1,0 +1,7 @@
+__pycache__/
+.tool_diag.log
+.whisper.log
+test_output/
+.pytest_cache/
+*.pyc
+.env
